@@ -20,7 +20,6 @@ export default function App() {
                 const data = await fetchQuestions(50);
                 setQuestions(data);
             } catch (err) {
-                console.error(err);
                 setError(`Failed to load questions after ${attempts + 1} attempt${attempts + 1 > 1 ? 's' : ''}`);
             } finally {
                 setLoading(false);

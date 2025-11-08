@@ -24,7 +24,6 @@ export default function CategoryChart({ questions }: Props) {
     const colors = categoryData.map(() => getRandomColor());
 
 
-    console.log(categoryData, 'categoryData');
     return (
         <div className="chart-container">
             <PieChart width={400} height={300}>
